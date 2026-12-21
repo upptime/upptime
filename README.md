@@ -48,7 +48,7 @@ Since launching, Upptime has grown to over 16,000 stars and is actively used by 
 
 - GitHub Actions is used as an uptime monitor
   - Every 5 minutes, a workflow visits your website to make sure it's up
-  - Response time is recorded every 6 hours and committed to git
+  - Response time is recorded once per day and committed to git
   - Graphs of response time are generated every day
 - GitHub Issues is used for incident reports
   - An issue is opened if an endpoint is down
@@ -97,7 +97,7 @@ When the GitHub Actions workflow detects that one of your URLs is down, it autom
 
 #### Commits for response time
 
-Four times per day, another workflow runs and records the response time of your websites. This data is committed to GitHub, so it's available in the commit history of each file ([example commit history](https://github.com/koj-co/upptime/commits/master/history/wikipedia.yml)). Then, the GitHub API is used to graph the response time history of each endpoint and to track when a site went down.
+Once per day, another workflow runs and records the response time of your websites. This data is committed to GitHub, so it's available in the commit history of each file ([example commit history](https://github.com/koj-co/upptime/commits/master/history/wikipedia.yml)). Then, the GitHub API is used to graph the response time history of each endpoint and to track when a site went down.
 
 <table>
   <tr>
